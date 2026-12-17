@@ -17,9 +17,9 @@
 
 <img src="assets/s4.svg" alt="stack">
 
-<p>
-<img src="https://skillicons.dev/icons?i=py,ts,js,cs,swift,kotlin,html,react,vite,nodejs,git,github,powershell" alt="stack">
-</p>
+<img src="assets/stack.svg" alt="ferramentas">
+
+<sub>Projetos de código são desenhados e validados por mim e escritos com apoio de IA generativa.</sub>
 
 <img src="assets/s5.svg" alt="stats">
 <img src="assets/stats.svg" alt="estatísticas">

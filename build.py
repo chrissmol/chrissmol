@@ -118,9 +118,18 @@ def contrib3d(cal):
     wd, ht = 40 + len(weeks) * sx, oy + 7 * sy + 20
     svg(wd, ht, f'<rect width="{wd}" height="{ht}" rx="10" fill="{PANEL}" stroke="{LINE}"/>{"".join(out)}', "contrib3d.svg")
 
+def chips():
+    x, y, body = 0, 0, ""
+    for s in P["stack"]:
+        w = len(s) * 8 + 24
+        if x + w > W: x, y = 0, y + 34
+        body += f'<rect x="{x}" y="{y}" width="{w}" height="26" rx="13" fill="{PANEL}" stroke="{CYN}" opacity=".9"/><text x="{x+w/2}" y="{y+17}" font-size="12" fill="{CYN}" text-anchor="middle">{e(s)}</text>'
+        x += w + 8
+    svg(W, y + 26, body, "stack.svg")
+
 def main():
     os.makedirs(OUT, exist_ok=True)
-    header(); whoami()
+    header(); whoami(); chips()
     for i, (cmd, r, nm) in enumerate([("whoami", "SOBRE", "s1"), ("ls trabalho/", "TRABALHO", "s2"), ("ls pessoais/", "PROJETOS PESSOAIS", "s3"), ("cat stack.json", "TECNOLOGIAS", "s4"), ("./stats.sh", "ATUALIZADO DIARIAMENTE", "s5")], 1):
         section(i, cmd, r, f"{nm}.svg")
     cards(P["featured"], "projects.svg", "", GRN); cards(P["building"], "building.svg", "", PUR)

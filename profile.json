@@ -14,7 +14,7 @@
   ],
   [
    "FOCO",
-   "Sydle/BPM, Python e IA"
+   "Sydle/BPM, automação e IA"
   ],
   [
    "ADMIN",
@@ -27,9 +27,9 @@
  ],
  "typing": [
   "transformando processos em sistemas",
-  "rodando Python",
-  "rodando Sydle / BPM",
-  "aplicando IA no dia a dia"
+  "automatizando com Sydle / BPM",
+  "construindo com IA generativa",
+  "simplificando o que é complexo"
  ],
  "featured": [
   {
@@ -37,9 +37,9 @@
    "title": "Dashboard de chamados",
    "desc": "Três telas para as TVs da TI e a gestão, integradas à API do Sydle. Dados de atendentes nem chegam às telas públicas.",
    "stack": [
-    "Python",
-    "HTML",
-    "API Sydle"
+    "IA generativa",
+    "Sydle",
+    "ITSM"
    ],
    "status": "em produção"
   },
@@ -80,8 +80,8 @@
    "title": "Tito",
    "desc": "Companheiro para Windows com ilha que expande no hover, mascote, timer de foco e controle de mídia.",
    "stack": [
-    "C#",
-    "Windows"
+    "Feito com IA",
+    "Desktop"
    ],
    "status": "público"
   },
@@ -90,9 +90,9 @@
    "title": "Pedreiraflix",
    "desc": "Interface estilo streaming para IPTV (Xtream Codes), feita com React e Vite.",
    "stack": [
-    "React",
-    "Vite",
-    "TypeScript"
+    "Feito com IA",
+    "Web",
+    "IA generativa"
    ],
    "status": "público"
   },
@@ -101,8 +101,8 @@
    "title": "MolBar",
    "desc": "Barra de comando com IA local para o Mac (Apple Foundation Models).",
    "stack": [
-    "Swift",
-    "IA local"
+    "Feito com IA",
+    "Mac"
    ],
    "status": "em construção"
   },
@@ -111,23 +111,21 @@
    "title": "Money Mol",
    "desc": "Busca e histórico de preços com alerta de promoção.",
    "stack": [
-    "Preços",
-    "Alertas"
+    "Feito com IA",
+    "Web"
    ],
    "status": "em construção"
   }
  ],
  "stack": [
-  "TypeScript",
-  "JavaScript",
-  "C#",
-  "Swift",
-  "Kotlin",
-  "HTML",
-  "PowerShell",
-  "React",
-  "Vite",
-  "Node",
-  "Git"
+  "Sydle / BPM",
+  "Google Workspace",
+  "TOTVS RM",
+  "Chrome Enterprise",
+  "ITSM",
+  "IA generativa",
+  "Obsidian",
+  "AWS Cloud",
+  "Git / GitHub"
  ]
 }
