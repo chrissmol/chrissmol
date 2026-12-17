@@ -119,13 +119,18 @@ def contrib3d(cal):
     svg(wd, ht, f'<rect width="{wd}" height="{ht}" rx="10" fill="{PANEL}" stroke="{LINE}"/>{"".join(out)}', "contrib3d.svg")
 
 def chips():
-    x, y, body = 0, 0, ""
+    rows, cur, x = [], [], 0
     for s in P["stack"]:
         w = len(s) * 8 + 24
-        if x + w > W: x, y = 0, y + 34
-        body += f'<rect x="{x}" y="{y}" width="{w}" height="26" rx="13" fill="{PANEL}" stroke="{CYN}" opacity=".9"/><text x="{x+w/2}" y="{y+17}" font-size="12" fill="{CYN}" text-anchor="middle">{e(s)}</text>'
-        x += w + 8
-    svg(W, y + 26, body, "stack.svg")
+        if x + w > W and cur: rows.append(cur); cur, x = [], 0
+        cur.append((s, w)); x += w + 8
+    rows.append(cur); body = ""
+    for r, row in enumerate(rows):
+        x = (W - (sum(w for _, w in row) + 8 * (len(row) - 1))) / 2; y = r * 34
+        for s, w in row:
+            body += f'<rect x="{x:.1f}" y="{y}" width="{w}" height="26" rx="13" fill="{PANEL}" stroke="{CYN}"/><text x="{x+w/2:.1f}" y="{y+17}" font-size="12" fill="{CYN}" text-anchor="middle">{e(s)}</text>'
+            x += w + 8
+    svg(W, len(rows) * 34 - 8, body, "stack.svg")
 
 def main():
     os.makedirs(OUT, exist_ok=True)

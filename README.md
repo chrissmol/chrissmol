@@ -17,9 +17,13 @@
 
 <img src="assets/s4.svg" alt="stack">
 
+<div align="center">
+
 <img src="assets/stack.svg" alt="ferramentas">
 
 <sub>Projetos de código são desenhados e validados por mim e escritos com apoio de IA generativa.</sub>
+
+</div>
 
 <img src="assets/s5.svg" alt="stats">
 <img src="assets/stats.svg" alt="estatísticas">
