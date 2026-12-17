@@ -1,0 +1,133 @@
+{
+ "user": "chrissmol",
+ "name": "Christian Mol",
+ "tagline": "Analista de Sistemas · automação e IA",
+ "location": "São Paulo, SP",
+ "whoami": [
+  [
+   "AGORA",
+   "Aux. de TI · IISC"
+  ],
+  [
+   "ESTUDO",
+   "Tecnólogo ADS · Senac"
+  ],
+  [
+   "FOCO",
+   "Sydle/BPM, Python e IA"
+  ],
+  [
+   "ADMIN",
+   "Google Workspace · 500+ Chromebooks"
+  ],
+  [
+   "CERTIF.",
+   "AWS Cloud · TOTVS RM"
+  ]
+ ],
+ "typing": [
+  "transformando processos em sistemas",
+  "rodando Python",
+  "rodando Sydle / BPM",
+  "aplicando IA no dia a dia"
+ ],
+ "featured": [
+  {
+   "tag": "PYTHON · ITSM · PRIVACIDADE",
+   "title": "Dashboard de chamados",
+   "desc": "Três telas para as TVs da TI e a gestão, integradas à API do Sydle. Dados de atendentes nem chegam às telas públicas.",
+   "stack": [
+    "Python",
+    "HTML",
+    "API Sydle"
+   ],
+   "status": "em produção"
+  },
+  {
+   "tag": "SYDLE · PORTAL",
+   "title": "Portal de serviços",
+   "desc": "Portal interno com horários de aula, calendário escolar e base de conhecimento da TI.",
+   "stack": [
+    "Sydle",
+    "BPM"
+   ],
+   "status": "em produção"
+  },
+  {
+   "tag": "SYDLE · ATIVOS",
+   "title": "Gestão de ativos de TI",
+   "desc": "Ciclo de vida, empréstimos e manutenções de equipamentos, com registro de ocorrências.",
+   "stack": [
+    "Sydle",
+    "BPM"
+   ],
+   "status": "em produção"
+  },
+  {
+   "tag": "AUTOMAÇÃO · ACESSOS",
+   "title": "Acessos de novos colaboradores",
+   "desc": "Fluxo automatizado do pedido à liberação das contas.",
+   "stack": [
+    "Sydle",
+    "Google Workspace"
+   ],
+   "status": "em produção"
+  }
+ ],
+ "building": [
+  {
+   "tag": "DESKTOP · WINDOWS",
+   "title": "Tito",
+   "desc": "Companheiro para Windows com ilha que expande no hover, mascote, timer de foco e controle de mídia.",
+   "stack": [
+    "C#",
+    "Windows"
+   ],
+   "status": "público"
+  },
+  {
+   "tag": "WEB · STREAMING",
+   "title": "Pedreiraflix",
+   "desc": "Interface estilo streaming para IPTV (Xtream Codes), feita com React e Vite.",
+   "stack": [
+    "React",
+    "Vite",
+    "TypeScript"
+   ],
+   "status": "público"
+  },
+  {
+   "tag": "MAC · IA LOCAL",
+   "title": "MolBar",
+   "desc": "Barra de comando com IA local para o Mac (Apple Foundation Models).",
+   "stack": [
+    "Swift",
+    "IA local"
+   ],
+   "status": "em construção"
+  },
+  {
+   "tag": "WEB · FINANÇAS",
+   "title": "Money Mol",
+   "desc": "Busca e histórico de preços com alerta de promoção.",
+   "stack": [
+    "Preços",
+    "Alertas"
+   ],
+   "status": "em construção"
+  }
+ ],
+ "stack": [
+  "TypeScript",
+  "JavaScript",
+  "C#",
+  "Swift",
+  "Kotlin",
+  "HTML",
+  "PowerShell",
+  "React",
+  "Vite",
+  "Node",
+  "Git"
+ ]
+}
